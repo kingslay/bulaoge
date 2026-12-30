@@ -1,6 +1,8 @@
 #EXTM3U
+#EXTALBUMARTURL:https://d.musicapp.migu.cn/data/oss/resource/00/5k/7a/a16ad6bd7a7e43c48f534c2a5c56c088.webp
 #EXTINF:-1 group-title="github",blg050318-blg050318.wma
 ./blg050318-blg050318.wma
+#EXTALBUMARTURL:https://d.musicapp.migu.cn/data/oss/resource/00/5k/o4/da4d3c273c7b49d28963ab9b7b22e16a.webp
 #EXTINF:-1 group-title="github",blg060124-blg060124.wma
 ./blg060124-blg060124.wma
 #EXTINF:-1 group-title="github",blg061121-blg061121.wma
